@@ -66233,8 +66233,7 @@
         "4132": 41,
         "4248": 11,
         "4261": 3,
-        "4279": 22,
-        "NO_ID": 1
+        "4279": 22
       },
       "hu": {
         "762": 38,
@@ -80943,8 +80942,7 @@
             "3141": 341,
             "3207": 108,
             "3356": 137,
-            "3872": 5,
-            "NO_ID": 0
+            "3872": 5
           },
           "items": [
             {
@@ -81010,14 +81008,6 @@
               "prev": 108,
               "curr": 118,
               "price": 17.5
-            },
-            {
-              "id": "NO_ID",
-              "title": "Lead Generation SKU6062 Kolumnowy klimatyzator (chłodząco-grzejący) (NS) Poland SKU6062 NO_ID",
-              "delta": 1,
-              "prev": 0,
-              "curr": 1,
-              "price": 0
             },
             {
               "id": "3872",
@@ -81794,12 +81784,6 @@
               "delta": -3,
               "price": 23,
               "title": "Lead Generation Column air conditioner (cooling and heating) Poland SKU6062 #3238"
-            },
-            {
-              "id": "NO_ID",
-              "delta": -1,
-              "price": 0,
-              "title": "Lead Generation Nieznana Oferta PL NO_ID [SPADEK DO 0]"
             }
           ]
         },
@@ -96542,12 +96526,6 @@
                   "delta": -3,
                   "price": 23,
                   "title": "Lead Generation Column air conditioner (cooling and heating) Poland SKU6062 #3238"
-                },
-                {
-                  "id": "NO_ID",
-                  "delta": -1,
-                  "price": 0,
-                  "title": "Lead Generation Nieznana Oferta PL NO_ID [SPADEK DO 0]"
                 }
               ],
               "usedByInvoice": "INV-308"
@@ -138750,12 +138728,6 @@
           "delta": -3,
           "price": 23,
           "title": "Lead Generation Column air conditioner (cooling and heating) Poland SKU6062 #3238"
-        },
-        {
-          "id": "NO_ID",
-          "delta": -1,
-          "price": 0,
-          "title": "Lead Generation Nieznana Oferta PL NO_ID [SPADEK DO 0]"
         }
       ],
       "usedByInvoice": "INV-308"
